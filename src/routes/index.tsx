@@ -9,9 +9,9 @@ import { Logo } from "@/components/Logo";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "tellyscope — TV advert verification for the UK" },
+      { title: "Tellyscope — TV advert verification for the UK" },
       { name: "description", content: "Verify which TV advert creative actually aired, on which channel and when — using audio fingerprinting, frame matching and phone-number checks." },
-      { property: "og:title", content: "tellyscope — Know what aired, not just what was planned" },
+      { property: "og:title", content: "Tellyscope — Know what aired, not just what was planned" },
       { property: "og:description", content: "Evidence-backed TV advertising verification: channel, time and exact creative version." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -85,7 +85,7 @@ function Hero() {
             Know what aired.<br /><span className="text-teal">Not just what was planned.</span>
           </h1>
           <p className="mt-6 max-w-lg text-lg text-ink-muted">
-            tellyscope verifies the exact TV advert that went out — the channel, the time and the creative version — so you can compare real broadcasts against your plan and catch the wrong edit before it costs you.
+            Tellyscope verifies the exact TV advert that went out — the channel, the time and the creative version — so you can compare real broadcasts against your plan and catch the wrong edit before it costs you.
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
             <a href="#contact" className="group inline-flex items-center gap-2 rounded-full bg-teal px-6 py-3 font-semibold text-ink shadow-glow transition hover:brightness-110">
@@ -101,17 +101,17 @@ function Hero() {
 }
 
 const rows = [
-  { ch: "Channel A", t: "19:42:10", ad: "Spring Sale 30s", v: "v2 · 0800 000 0001", ok: true, c: "High" },
-  { ch: "Channel B", t: "19:58:34", ad: "Spring Sale 20s", v: "v2 · 0800 000 0001", ok: true, c: "High" },
-  { ch: "Channel C", t: "20:14:02", ad: "Spring Sale 30s", v: "v1 · 0800 000 0002", ok: false, c: "Version mismatch" },
-  { ch: "Channel A", t: "20:31:47", ad: "Brand Story 40s", v: "v3 · 0800 000 0003", ok: true, c: "High" },
+  { ch: "ITV3", t: "19:42:10", ad: "Spring Sale 30s", v: "v2 · 0800 000 0001", ok: true, c: "High" },
+  { ch: "Channel 5", t: "19:58:34", ad: "Spring Sale 60s", v: "v2 · 0800 000 0001", ok: true, c: "High" },
+  { ch: "Channel 4", t: "20:14:02", ad: "Spring Sale 30s", v: "v1 · 0800 000 0002", ok: false, c: "Version mismatch" },
+  { ch: "ITV3", t: "20:31:47", ad: "Brand Story 120s", v: "v3 · 0800 000 0003", ok: true, c: "High" },
 ];
 
 function Mockup() {
   return (
     <div className="relative">
       <div className="absolute -inset-6 rounded-3xl bg-teal/10 blur-3xl" aria-hidden />
-      <div className="relative overflow-hidden rounded-2xl border border-ink-border bg-ink-card/90 shadow-glow" role="img" aria-label="Illustrative example of the tellyscope verification interface with sample data">
+      <div className="relative overflow-hidden rounded-2xl border border-ink-border bg-ink-card/90 shadow-glow" role="img" aria-label="Illustrative example of the Tellyscope verification interface with sample data">
         <div className="pointer-events-none absolute inset-0 scanlines" />
         <div className="pointer-events-none absolute inset-x-0 top-0 h-1/4 bg-gradient-to-b from-teal/10 to-transparent animate-scan" />
         <div className="flex items-center justify-between border-b border-ink-border px-5 py-3">
@@ -256,11 +256,11 @@ function About() {
       <div className="pointer-events-none absolute inset-0 grid-lines" />
       <div className="relative mx-auto grid max-w-6xl gap-12 px-5 lg:grid-cols-2">
         <div>
-          <p className="font-mono text-xs uppercase tracking-widest text-teal">Why tellyscope</p>
+          <p className="font-mono text-xs uppercase tracking-widest text-teal">Why Tellyscope</p>
           <h2 className="mt-3 text-3xl font-semibold sm:text-4xl">Independent, evidence-led TV verification</h2>
         </div>
         <div className="space-y-5 text-lg text-ink-muted">
-          <p>Schedules say what should happen. tellyscope is a UK startup building tools to show what did — backed by audio and visual evidence rather than assumptions.</p>
+          <p>Schedules say what should happen. Tellyscope is a UK startup building tools to show what did — backed by audio and visual evidence rather than assumptions.</p>
           <p>We're working with early partners to shape the product. If verifying TV delivery matters to your team, we'd like to hear what you need.</p>
           <p className="flex items-center gap-2 text-base text-ink-foreground"><ShieldCheck className="h-5 w-5 text-teal" /> Independent of broadcasters and media sellers.</p>
         </div>
@@ -339,7 +339,7 @@ function Footer() {
         <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-foreground">
           <span>Privacy policy (coming soon)</span>
           <span>Terms (coming soon)</span>
-          <span>© {new Date().getFullYear()} tellyscope</span>
+          <span>© {new Date().getFullYear()} Tellyscope</span>
         </div>
       </div>
     </footer>

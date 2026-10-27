@@ -148,7 +148,7 @@ function Mockup() {
           <AudioWaveform className="h-4 w-4 text-teal" /> Audio + frame evidence attached to each event
         </div>
       </div>
-      <p className="mt-3 text-center font-mono text-[11px] text-ink-muted">Illustrative interface. Channels, times and numbers are placeholders.</p>
+      <p className="mt-3 text-center font-mono text-[11px] text-ink-muted">Illustrative interface. Channels, times, numbers and product image are for illustration purposes only.</p>
     </div>
   );
 }

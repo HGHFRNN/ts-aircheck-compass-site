@@ -232,7 +232,7 @@ function Features() {
     { icon: GitCompare, t: "Planned vs actual", d: "Compare broadcasts against your schedule, spot by spot." },
     { icon: Film, t: "Evidence clips & frames", d: "Supporting audio and frames for each verified event." },
     { icon: AlertTriangle, t: "Exceptions & gap reporting", d: "Mismatches, missing spots and monitoring gaps made visible." },
-    { icon: Zap, t: "Near real-time monitoring", d: "Airings surface as they broadcast, instead of waiting for the industry's consolidated reporting window — so a wrong creative can be flagged the same day." },
+    { icon: Zap, t: "Real time broadcast monitoring", d: "Spots surface as they broadcast, so wrong creatives can be flagged the same day." },
   ];
   return (
     <section className="mx-auto max-w-6xl px-5 py-24">

@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState, type FormEvent } from "react";
 import {
   Radio, AudioWaveform, ListChecks, Megaphone, PhoneCall, Users, Clock, Hash,
-  GitCompare, Film, AlertTriangle, ShieldCheck, Menu, X, ArrowRight, Check,
+  GitCompare, Film, AlertTriangle, ShieldCheck, Menu, X, ArrowRight, Check, Zap,
 } from "lucide-react";
 import { Logo } from "@/components/Logo";
 
@@ -232,6 +232,7 @@ function Features() {
     { icon: GitCompare, t: "Planned vs actual", d: "Compare broadcasts against your schedule, spot by spot." },
     { icon: Film, t: "Evidence clips & frames", d: "Supporting audio and frames for each verified event." },
     { icon: AlertTriangle, t: "Exceptions & gap reporting", d: "Mismatches, missing spots and monitoring gaps made visible." },
+    { icon: Zap, t: "Near real-time monitoring", d: "Airings surface as they broadcast, instead of waiting for the industry's consolidated reporting window — so a wrong creative can be flagged the same day." },
   ];
   return (
     <section className="mx-auto max-w-6xl px-5 py-24">
@@ -244,7 +245,6 @@ function Features() {
             <p className="mt-1.5 text-sm text-muted-foreground">{x.d}</p>
           </div>
         ))}
-        <div className="hidden bg-card p-7 lg:block" aria-hidden />
       </div>
     </section>
   );

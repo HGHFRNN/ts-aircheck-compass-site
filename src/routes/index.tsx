@@ -89,7 +89,7 @@ function Hero() {
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
             <a href="#contact" className="group inline-flex items-center gap-2 rounded-full bg-teal px-6 py-3 font-semibold text-ink shadow-glow transition hover:brightness-110">
-              Discuss a demo <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+              Request a demo <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </a>
             <a href="#how" className="inline-flex items-center rounded-full border border-ink-border px-6 py-3 font-semibold text-ink-foreground transition hover:bg-ink-card">How it works</a>
           </div>
@@ -293,7 +293,7 @@ function Contact() {
   return (
     <section id="contact" className="mx-auto max-w-6xl scroll-mt-20 px-5 py-24">
       <div className="grid gap-12 lg:grid-cols-2">
-        <SectionHead eyebrow="Talk to us" title="Discuss a demo" body="Tell us about your campaigns and what you need to verify. We'll follow up once contact details are live." />
+        <SectionHead eyebrow="Talk to us" title="Request a demo" body="Tell us about your campaigns and what you need to verify. We'll follow up once contact details are live." />
         <div className="rounded-2xl border bg-card p-7 shadow-card">
           {sent ? (
             <div role="status" className="py-10 text-center">

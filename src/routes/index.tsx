@@ -54,7 +54,7 @@ function Header() {
           {nav.map((n) => (
             <a key={n.href} href={n.href} className="text-sm text-ink-muted transition-colors hover:text-ink-foreground">{n.label}</a>
           ))}
-          <a href="#contact" className="rounded-full bg-teal px-4 py-2 text-sm font-semibold text-ink transition hover:brightness-110">Talk to us</a>
+          <a href="mailto:stewart@tellyscope.co.uk" className="rounded-full bg-teal px-4 py-2 text-sm font-semibold text-ink transition hover:brightness-110">Talk to us</a>
         </nav>
         <button className="rounded-md p-2 text-ink-foreground md:hidden" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} onClick={() => setOpen(!open)}>
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -65,7 +65,7 @@ function Header() {
           {nav.map((n) => (
             <a key={n.href} href={n.href} onClick={() => setOpen(false)} className="block py-3 text-ink-muted hover:text-ink-foreground">{n.label}</a>
           ))}
-          <a href="#contact" onClick={() => setOpen(false)} className="mt-2 block rounded-full bg-teal px-4 py-2.5 text-center text-sm font-semibold text-ink">Talk to us</a>
+          <a href="mailto:stewart@tellyscope.co.uk" onClick={() => setOpen(false)} className="mt-2 block rounded-full bg-teal px-4 py-2.5 text-center text-sm font-semibold text-ink">Talk to us</a>
         </nav>
       )}
     </header>

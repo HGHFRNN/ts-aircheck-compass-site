@@ -11,5 +11,17 @@ export default defineConfig({
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },
+    // Prerender every route to static HTML so `bun run build` yields a static site.
+    prerender: { enabled: true, crawlLinks: true },
+  },
+  // Static output: skip the server runtime; TanStack Start prerenders the HTML into the client build.
+  nitro: false,
+  // Client build (static HTML + assets) goes straight into dist/; the throwaway
+  // server bundle used only for prerendering goes to .build-server/.
+  vite: {
+    environments: {
+      client: { build: { outDir: "dist" } },
+      ssr: { build: { outDir: ".build-server" } },
+    },
   },
 });

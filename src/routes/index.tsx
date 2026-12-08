@@ -54,7 +54,7 @@ function Header() {
           {nav.map((n) => (
             <a key={n.href} href={n.href} className="text-sm text-ink-muted transition-colors hover:text-ink-foreground">{n.label}</a>
           ))}
-          <a href="mailto:stewart@tellyscope.co.uk" className="rounded-full bg-teal px-4 py-2 text-sm font-semibold text-ink transition hover:brightness-110">Talk to us</a>
+          <a href="#contact" className="rounded-full bg-teal px-4 py-2 text-sm font-semibold text-ink transition hover:brightness-110">Talk to us</a>
         </nav>
         <button className="rounded-md p-2 text-ink-foreground md:hidden" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} onClick={() => setOpen(!open)}>
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -65,7 +65,7 @@ function Header() {
           {nav.map((n) => (
             <a key={n.href} href={n.href} onClick={() => setOpen(false)} className="block py-3 text-ink-muted hover:text-ink-foreground">{n.label}</a>
           ))}
-          <a href="mailto:stewart@tellyscope.co.uk" onClick={() => setOpen(false)} className="mt-2 block rounded-full bg-teal px-4 py-2.5 text-center text-sm font-semibold text-ink">Talk to us</a>
+          <a href="#contact" onClick={() => setOpen(false)} className="mt-2 block rounded-full bg-teal px-4 py-2.5 text-center text-sm font-semibold text-ink">Talk to us</a>
         </nav>
       )}
     </header>
@@ -285,7 +285,12 @@ function Contact() {
     if (!v("company")) errs.company = "Please enter your company.";
     if (v("message").length < 10) errs.message = "Please add a short message (10+ characters).";
     setErrors(errs);
-    if (Object.keys(errs).length === 0) setSent(true);
+    if (Object.keys(errs).length === 0) {
+      const subject = `Demo request from ${v("name")} (${v("company")})`;
+      const body = `Name: ${v("name")}\nWork email: ${v("email")}\nCompany: ${v("company")}\n\n${v("message")}`;
+      window.location.href = `mailto:stewart@tellyscope.co.uk?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      setSent(true);
+    }
   }
 
   const field = "mt-1.5 w-full rounded-lg border border-input bg-background px-3.5 py-2.5 text-foreground transition focus:border-ring focus:outline-none focus:ring-2 focus:ring-ring/40";
@@ -293,17 +298,17 @@ function Contact() {
   return (
     <section id="contact" className="mx-auto max-w-6xl scroll-mt-20 px-5 py-24">
       <div className="grid gap-12 lg:grid-cols-2">
-        <SectionHead eyebrow="Talk to us" title="Request a demo" body="Tell us about your campaigns and what you need to verify. We'll follow up once contact details are live." />
+        <SectionHead eyebrow="Talk to us" title="Request a demo" body="Tell us about your campaigns and what you need to verify. Send us a message and we'll get back to you." />
         <div className="rounded-2xl border bg-card p-7 shadow-card">
           {sent ? (
             <div role="status" className="py-10 text-center">
               <Check className="mx-auto h-8 w-8 text-teal" />
-              <p className="mt-4 font-medium">Thanks — this demo form isn't connected yet.</p>
-              <p className="mt-1 text-muted-foreground">Please contact us directly once contact details are configured.</p>
+              <p className="mt-4 font-medium">Thanks — your email app should now open with your message ready to send.</p>
+              <p className="mt-1 text-muted-foreground">If it doesn't, email us at stewart@tellyscope.co.uk.</p>
             </div>
           ) : (
             <form noValidate onSubmit={onSubmit} className="space-y-4">
-              <p className="rounded-md bg-secondary px-3 py-2 text-xs text-muted-foreground">Demo form — nothing you enter is sent or stored.</p>
+              <p className="rounded-md bg-secondary px-3 py-2 text-xs text-muted-foreground">Submitting opens your email app with your message addressed to Tellyscope.</p>
               {([
                 ["name", "Name", "text", "name"],
                 ["email", "Work email", "email", "email"],

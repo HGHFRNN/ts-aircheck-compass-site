@@ -5,6 +5,7 @@ import {
   GitCompare, Film, AlertTriangle, ShieldCheck, Menu, X, ArrowRight, Check, Zap,
 } from "lucide-react";
 import { Logo } from "@/components/Logo";
+import { SiteFooter } from "@/components/SiteFooter";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -39,7 +40,7 @@ function Index() {
         <About />
         <Contact />
       </main>
-      <Footer />
+      <SiteFooter />
     </div>
   );
 }
@@ -336,17 +337,3 @@ function Contact() {
   );
 }
 
-function Footer() {
-  return (
-    <footer className="border-t bg-card">
-      <div className="mx-auto flex max-w-6xl flex-col gap-6 px-5 py-10 sm:flex-row sm:items-center sm:justify-between">
-        <Logo />
-        <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-foreground">
-          <span>Privacy policy (coming soon)</span>
-          <span>Terms (coming soon)</span>
-          <span>© {new Date().getFullYear()} Tellyscope</span>
-        </div>
-      </div>
-    </footer>
-  );
-}

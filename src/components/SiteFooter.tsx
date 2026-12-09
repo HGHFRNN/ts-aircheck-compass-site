@@ -12,7 +12,7 @@ export function SiteFooter() {
           <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-foreground">
             <Link to="/privacy" className="transition-colors hover:text-foreground">Privacy Policy</Link>
             <Link to="/terms" className="transition-colors hover:text-foreground">Terms</Link>
-            <span>© {new Date().getFullYear()} Tellyscope</span>
+            <span>© {new Date().getFullYear()} Tellyscope Media Solutions Limited</span>
           </div>
         </div>
         <address className="mt-7 max-w-5xl text-xs not-italic leading-6 text-muted-foreground">

@@ -21,7 +21,7 @@ function PrivacyPolicy() {
   return (
     <LegalPage title="Privacy Policy">
       <LegalSection title="1. Who we are">
-        <p>This policy explains how Tellyscope Media Solutions Limited (&quot;Tellyscope&quot;, &quot;we&quot;, &quot;us&quot;) uses personal information. We are registered in England and Wales under company number 17550742, with our registered office at 20, 4th Floor Lilly House, Waldram Crescent, London, SE23 3LW. We are the data controller for the information described below. Our ICO registration number is [ICO REGISTRATION NUMBER: add once registered]. Our VAT number is 21481 20685.</p>
+        <p>This policy explains how Tellyscope Media Solutions Limited (&quot;Tellyscope&quot;, &quot;we&quot;, &quot;us&quot;) uses personal information. We are registered in England and Wales under company number 17550742, with our registered office at 20, 4th Floor Lilly House, Waldram Crescent, London, SE23 3LW. We are the data controller for the information described below. Our VAT number is 21481 20685.</p>
         <p>We handle personal information in line with the UK GDPR, the Data Protection Act 2018 and the Privacy and Electronic Communications Regulations 2003 (PECR), as amended, including by the Data (Use and Access) Act 2025.</p>
         <p>Contact: <LegalLink href="mailto:stewart@tellyscope.co.uk">stewart@tellyscope.co.uk</LegalLink></p>
       </LegalSection>
